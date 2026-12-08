@@ -1,14 +1,14 @@
-# Education Hub Ghana Website
+# SWAN Ghana Website
 
-Responsive multi-page static website for Education Hub Ghana, a youth-driven nonprofit advancing inclusive, equitable and quality education in Ghana.
+Responsive multi-page static website for the Savannah Women Advocacy Network (SWAN), a nonprofit empowering women in marginalized communities across Ghana through human rights advocacy, agriculture and skills training.
 
 ## Pages
 
-- `index.html` — homepage and current school data collection focus
+- `index.html` — homepage, what we do, team section and current focus
 - `services.html` — what the organization does
-- `about.html` — history, vision, mission, values and approach
+- `about.html` — who we are, vision, mission, values, journey and team
 - `projects.html` — programs, initiatives and partnerships
-- `contact.html` — partnership, volunteering, research and data inquiries
+- `contact.html` — partnership, volunteering and training inquiries
 
 ## Run locally
 
@@ -24,5 +24,6 @@ Then open http://localhost:8080.
 - Warm nonprofit visual style with light/dark theme support
 - Scroll reveal animations and animated statistics
 - Program filtering
+- Team section with member profiles
 - FAQ accordions
 - Validated contact form
