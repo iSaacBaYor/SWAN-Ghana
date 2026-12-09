@@ -36,6 +36,26 @@
     }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
+    const slider = document.querySelector('.hero-slider');
+    if (slider) {
+      const slides = [...slider.querySelectorAll('img')], dotsWrap = slider.querySelector('.slider-dots');
+      let current = 0, timer;
+      const dots = slides.map((_, i) => {
+        const d = document.createElement('button');
+        d.type = 'button'; d.setAttribute('aria-label', `Show slide ${i + 1}`);
+        d.addEventListener('click', () => { show(i); start(); });
+        dotsWrap.appendChild(d); return d;
+      });
+      const show = i => {
+        slides[current].classList.remove('active'); dots[current].classList.remove('active');
+        current = (i + slides.length) % slides.length;
+        slides[current].classList.add('active'); dots[current].classList.add('active');
+      };
+      const start = () => { clearInterval(timer); timer = setInterval(() => show(current + 1), 5000); };
+      dots[0].classList.add('active');
+      start();
+    }
+
     const counterIO = new IntersectionObserver(entries => {
       entries.forEach(en => {
         if (!en.isIntersecting) return;
