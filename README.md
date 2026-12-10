@@ -6,7 +6,8 @@ Responsive multi-page static website for the Savannah Women Advocacy Network (SW
 
 - `index.html` — homepage, what we do, team section and current focus
 - `services.html` — what the organization does
-- `about.html` — who we are, vision, mission, values, journey and team
+- `about.html` — who we are, vision, mission, values, journey and team preview
+- `team.html` — dedicated team profiles, roles and working principles
 - `projects.html` — programs, initiatives and partnerships
 - `contact.html` — partnership, volunteering and training inquiries
 
